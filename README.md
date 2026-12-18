@@ -33,10 +33,18 @@ La Skill sola no lee tu contenido.
 4. Pégalo en tu terminal o en tu archivo de configuración, reinicia tu cliente y pídele a tu IA
    que liste las herramientas del servidor `bief-{tu-organización}`.
 
+## Acceso por ámbitos y gestión con aprobación
+
+Puedes vincular una clave a un miembro para limitar su acceso a los registros y campos
+que le corresponden. Una organización autogestionada también puede habilitar permisos
+administrativos separados para consultar ámbitos, roles y miembros, y proponer cambios.
+El enlace de revisión caduca en quince minutos. Solo una persona administradora puede
+aplicar el cambio desde el panel.
+
 ## Lo que tu IA no podrá hacer, a propósito
 
 Borrar nada que no se pueda recuperar: una tipología, un medio, un formulario, un webhook. Tampoco
-crear o revocar claves, regenerar secretos, cambiar ajustes, equipo o dominios, ni exportar tu
+crear o revocar claves, regenerar secretos, cambiar ajustes o dominios, quitar miembros, ni exportar tu
 organización. Eso sigue siendo de una persona con sesión abierta. Lo que sí hace es decirte quién
 puede y en qué pantalla, en vez de dejarte a medias o inventarse un atajo.
 
